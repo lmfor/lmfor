@@ -1,5 +1,3 @@
-# Hi
-
 ## I'm Leo
 
 CS student focused on LLM research, inference optimization, and AI systems.
@@ -12,7 +10,7 @@ CS student focused on LLM research, inference optimization, and AI systems.
 - Building ML systems from fundamentals
 
 ## Languages & Tools
-**Python | C++ 
+- Python | C++ 
 
 PyTorch, Hugging Face, LangChain/LangGraph, Docker, Git, Linux
 
