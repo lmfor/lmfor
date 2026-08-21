@@ -1,22 +1,24 @@
-# Hi there 👋
+# Hi
 
-## I'm Leo ⭐
+## I'm Leo
 
-CS student with bottom-up ML experience, from fundamentals to real-world systems.
+CS student focused on LLM research, inference optimization, and AI systems.
 
-## What I’m working on
-- Creating a basic machine learning library
-- ML + LLM systems (RAG, embeddings, evals)
-- Agents + workflow tooling
-- Training + inference experiments
+## What I'm Working On
+- LLM inference optimization and quantization
+- Multi-agent architectures and orchestration
+- Model internals, evaluation, and benchmarking
+- Mixture-of-Experts (MoE) architectures
+- Building ML systems from fundamentals
 
 ## Languages & Tools
-**Python | C++ | C | Java** 
+**Python | C++ 
 
-TensorFlow, LangChain/LangGraph, Docker, Git, Linux
+PyTorch, Hugging Face, LangChain/LangGraph, Docker, Git, Linux
+
+## Current Focus
+Undergraduate research in LLM efficiency, model architecture, and inference.
 
 ## Contact
-- LinkedIn : linkedin.com/in/leonardo-schaub-a53a28247/
-- Email    : leoschaub28@gmail.com
-
-⭐ If you're into building practical ML systems, we’ll get along.
+- LinkedIn: linkedin.com/in/leonardo-schaub-a53a28247/
+- Email: leoschaub28@gmail.com
